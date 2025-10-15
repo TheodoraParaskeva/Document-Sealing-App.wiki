@@ -1,15 +1,6 @@
-### Welcome to the Document-Sealing-App wiki!
+## Welcome to the Document-Sealing-App wiki!
 
-# 📄 Document Sealing App Overview:
-
-The Document Sealing App streamlines and automates the process of submitting and managing document sealing requests. It is designed to improve operational efficiency and minimise the risk of human error.
-The solution consists of the following components:
-
-Canvas App: Provides a user-friendly interface for submitting sealing requests and viewing related data.
-SharePoint List: Stores submitted documents and associated metadata, which is accessed and updated via the Canvas App.
-Power Automate Flow: Orchestrates the sealing process by triggering actions such as sending approval requests and notifications to relevant internal stakeholders through Outlook. This integrated approach ensures a consistent, traceable, and efficient sealing workflow.
-
-### 📄 Document Sealing App – Functional Overview:
+### 📄 Document Sealing App Overview:
 
 The Document Sealing App is designed to streamline the submission, approval, and tracking of document sealing requests. It integrates several Microsoft 365 components to deliver a seamless and efficient user experience:
 
@@ -19,28 +10,9 @@ The Document Sealing App is designed to streamline the submission, approval, and
 
 * SharePoint List: Serves as the central repository for all submitted requests. Each list item stores both metadata and associated documents uploaded through the Canvas App.
 
-This solution enhances operational efficiency, improves data integrity, and ensures transparency across the document sealing process.
-
-### 🧩 What is a Canvas App?
-
-* A Canvas App is one of the two main types of apps available in Microsoft Power Platform’s Power Apps. It is a low-code development tool that allows users to build custom applications with minimal coding, while still offering powerful functionality and flexibility.
-
-* Unlike Model-driven Apps, Canvas Apps provide a high level of design freedom, enabling developers to lay out the user interface exactly as they envision. Using Power Apps Studio, a drag-and-drop development environment, users can quickly create feature-rich apps by placing controls, connecting to data sources, and configuring logic — all without writing traditional code.
-
-* Canvas Apps support integration with multiple data sources, such as SharePoint, Dataverse, SQL, Excel, and more. While they can be built without code, they also support Power Fx, a formula-based language that allows developers to implement advanced logic and tailor the app to specific business needs.
-This combination of flexibility, ease of use, and extensibility makes Canvas Apps ideal for building tailored solutions that meet unique organisational requirements.
-
-# 🧩 Document Sealing Application – Components Overview
-
-The Document Sealing application is composed of several integrated elements within the Microsoft Power Platform, each playing a key role in delivering a seamless and automated sealing process:
-
-* Canvas App: The front-end interface used by staff to submit sealing requests. It includes field validation and search functionality to ensure accurate data entry and easy retrieval of existing records.
-
-* Power Automate Cloud Flow: This flow manages the approval process by triggering actions based on user submissions. It sends notifications and approval requests to internal stakeholders via Outlook and Microsoft Teams.
-
-* SharePoint List: Acts as the central data store for all submitted requests. Each item in the list represents a sealing request and can include associated documents uploaded through the Canvas App.
-
 * Connection References: These define and manage the connections between the app, flow, and data sources, ensuring secure and consistent access to services like SharePoint, Outlook, and Teams.
+
+_This solution enhances operational efficiency, improves data integrity, and ensures transparency across the document sealing process._
 
 <img width="757" height="316" alt="image" src="https://github.com/user-attachments/assets/a8ac31ef-cbea-4477-abbb-a3b626a5ca52" />
 
