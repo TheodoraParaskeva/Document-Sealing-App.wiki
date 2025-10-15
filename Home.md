@@ -24,18 +24,18 @@ The app includes several screens designed to guide users through the sealing req
 
 1. Home – Main navigation screen:
 
-<img width="933" height="430" alt="image" src="https://github.com/user-attachments/assets/69091221-55aa-410d-900e-461b97a3270e" />
+<img width="878" height="503" alt="image" src="https://github.com/user-attachments/assets/d2e74ea3-cdf7-4179-b8f9-2392918b8777" />
 
 2. 📝 AddRecordsScreen – Submit new requests with field validation.
 
 The Add Record Screen is split into two forms:
 
 * Form1 – Sealing Application
-* Form2_1 – Instructions to Business Services
+* Form2 – Instructions to Business Services
 
 Mandatory fields are marked with a red asterisk (*). The Submit button becomes active once all required fields are completed. The button’s OnSelect property contains the logic that triggers the submission process.
 
-<img width="963" height="430" alt="image" src="https://github.com/user-attachments/assets/8336cc1a-6684-4e6e-9e0d-5eadc50da101" />
+<img width="512" height="317" alt="image" src="https://github.com/user-attachments/assets/82568a5c-3964-4f21-8099-17ddd1b14596" />
 
 3. DetailScreen – View full request details:
 
@@ -56,55 +56,20 @@ Mandatory fields are marked with a red asterisk (*). The Submit button becomes a
 * Postal Address
 This logic ensures accurate data entry and a dynamic user experience based on the selected delivery method.
 
-🔧 Field Logic and File Uploads
-
-
-1. * SuccessScreen – Confirmation of successful submission.
-1. * Search – Find existing requests by ID, Name, or Address.
-
-
-
-
-
-
-
-<img width="1010" height="435" alt="image" src="https://github.com/user-attachments/assets/4eddb23d-a00b-4e77-aaca-e077ca9864cd" />
-
-<img width="1004" height="435" alt="image" src="https://github.com/user-attachments/assets/3d21207a-a5fa-4fb3-83a3-8e2eacbf58ae" />
-
-### 🛠️ Field Logic and Conditional Visibility
-
-* The Cost Centre field uses an If statement to enforce validation, requiring exactly six digits:
-If(Len(DataCardValue74_1.Text)<6, "Please enter 6 numbers", "")
-
-* The following fields are hidden by default and only become visible when the user selects ‘Post’ or ‘Courier’ from the ‘How to Send’ dropdown:
-
-* Business Name
-* Business Phone Number
-* Postal Address
-
-This logic ensures accurate data entry and a dynamic user experience based on the selected delivery method.
-
-<img width="1004" height="431" alt="image" src="https://github.com/user-attachments/assets/dab937a1-1d46-4b51-80e6-832b5520e1ee" />
-
 🔧 Field Logic and File Uploads:
-
 * This ensures that Business Name, Business Phone Number, and Postal Address are only shown when 'Post' or 'Courier' is selected.
 * The Attachments field allows users to upload up to 10 files, with a maximum total size of 1GB.
 
-The following If statement controls the visibility of fields based on the ‘How to Send’ selection:
-If(DataCardValue28_1.Selected.Value = "Post", true, If(DataCardValue28_1.Selected.Value = "Courier", true, false))
+<img width="584" height="362" alt="image" src="https://github.com/user-attachments/assets/c8ee6c2d-1e5b-4582-be12-1ad07544dcfb" />
 
-* This ensures that Business Name, Business Phone Number, and Postal Address are only shown when 'Post' or 'Courier' is selected.
+4. 🟢 SuccessScreen – Confirmation of successful submission.
 
-* The Attachments field allows users to upload up to 10 files, with a maximum total size of 1GB.
-
-<img width="1004" height="435" alt="image" src="https://github.com/user-attachments/assets/0e7ee257-71cd-404a-8451-3992a6a1be5f" />
-
-### 🟢 Success Screen
 * Displays a confirmation message indicating the Sealing request was successfully submitted.
 
-### 🔍 Search Screen
+<img width="509" height="178" alt="image" src="https://github.com/user-attachments/assets/08f6107d-e703-4e0e-aa7c-9de1d5654c6d" />
+
+5. 🔍 Search – Find existing requests by ID, Name, or Address.
+
 Provides dynamic search functionality with four key components:
 
 * 📝 Search Box – captures the user's query
@@ -112,7 +77,7 @@ Provides dynamic search functionality with four key components:
 * ➡️ Drill Icon ( > ) – opens detailed view of a record
 * 🔙 Back Button – returns to the previous screen
 
-<img width="1004" height="437" alt="image" src="https://github.com/user-attachments/assets/edda346c-c575-47c0-aae3-d855182bdf39" />
+<img width="512" height="70" alt="image" src="https://github.com/user-attachments/assets/5523636a-d741-44fc-9d40-487b77af3ce2" />
 
 ### ☁️ Cloud Flow Automation
 
