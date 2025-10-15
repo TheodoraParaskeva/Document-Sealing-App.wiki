@@ -1,4 +1,4 @@
-## # Welcome to the Document-Sealing-App wiki!
+### Welcome to the Document-Sealing-App wiki!
 
 # 📄 Document Sealing App Overview:
 
