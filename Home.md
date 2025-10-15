@@ -14,21 +14,20 @@ The Document Sealing App is designed to streamline the submission, approval, and
 
 _This solution enhances operational efficiency, improves data integrity, and ensures transparency across the document sealing process._
 
+
 <img width="757" height="316" alt="image" src="https://github.com/user-attachments/assets/a8ac31ef-cbea-4477-abbb-a3b626a5ca52" />
 
-### 📱 Screen Navigation
+
+## 📱 Screen Navigation
 
 The app includes several screens designed to guide users through the sealing request process:
 
-* Home – Main navigation screen.
-* AddRecordsScreen – Submit new requests with field validation.
-* DetailScreen – View full request details.
-* SuccessScreen – Confirmation of successful submission.
-* Search – Find existing requests by ID, Name, or Address.
+1. Home – Main navigation screen:
 
 <img width="933" height="430" alt="image" src="https://github.com/user-attachments/assets/69091221-55aa-410d-900e-461b97a3270e" />
 
-### 📝 Add Record Screen
+2. 📝 AddRecordsScreen – Submit new requests with field validation.
+
 The Add Record Screen is split into two forms:
 
 * Form1 – Sealing Application
@@ -38,18 +37,38 @@ Mandatory fields are marked with a red asterisk (*). The Submit button becomes a
 
 <img width="963" height="430" alt="image" src="https://github.com/user-attachments/assets/8336cc1a-6684-4e6e-9e0d-5eadc50da101" />
 
-### 📅 Date Field Logic
+3. DetailScreen – View full request details:
+
+📅 Date Field Logic:
 * The Date Field in the Document Sealing App is automatically populated with today’s date. This prevents users from submitting requests retroactively. The logic is implemented using an If statement, as shown in the figure below.
 
-<img width="1004" height="429" alt="image" src="https://github.com/user-attachments/assets/6c3caf87-fb1d-4757-ab4a-e0672c77865e" />
-
-### 🔘 Multi-Select Fields
+🔘 Multi-Select Fields:
 * The ‘Entities’ and ‘Document Type’ fields in the app allow users to select multiple options, enabling flexible input for requests. This functionality is illustrated in the figure below.
 
-<img width="1010" height="435" alt="image" src="https://github.com/user-attachments/assets/4eddb23d-a00b-4e77-aaca-e077ca9864cd" />
-
-### 🔢 Cost Centre Field
+🔢 Cost Centre Field:
 * The ‘Cost Centre’ field only accepts numeric input (0–9) and is limited to six digits, reflecting the format used in real-life cost centre codes. This ensures consistency and prevents invalid entries.
+
+🛠️ Field Logic and Conditional Visibility:
+* The Cost Centre field uses an If statement to enforce validation, requiring exactly six digits.
+* The following fields are hidden by default and only become visible when the user selects ‘Post’ or ‘Courier’ from the ‘How to Send’ dropdown:
+* Business Name
+* Business Phone Number
+* Postal Address
+This logic ensures accurate data entry and a dynamic user experience based on the selected delivery method.
+
+🔧 Field Logic and File Uploads
+
+
+1. * SuccessScreen – Confirmation of successful submission.
+1. * Search – Find existing requests by ID, Name, or Address.
+
+
+
+
+
+
+
+<img width="1010" height="435" alt="image" src="https://github.com/user-attachments/assets/4eddb23d-a00b-4e77-aaca-e077ca9864cd" />
 
 <img width="1004" height="435" alt="image" src="https://github.com/user-attachments/assets/3d21207a-a5fa-4fb3-83a3-8e2eacbf58ae" />
 
@@ -68,7 +87,10 @@ This logic ensures accurate data entry and a dynamic user experience based on th
 
 <img width="1004" height="431" alt="image" src="https://github.com/user-attachments/assets/dab937a1-1d46-4b51-80e6-832b5520e1ee" />
 
-### 🔧 Field Logic and File Uploads
+🔧 Field Logic and File Uploads:
+
+* This ensures that Business Name, Business Phone Number, and Postal Address are only shown when 'Post' or 'Courier' is selected.
+* The Attachments field allows users to upload up to 10 files, with a maximum total size of 1GB.
 
 The following If statement controls the visibility of fields based on the ‘How to Send’ selection:
 If(DataCardValue28_1.Selected.Value = "Post", true, If(DataCardValue28_1.Selected.Value = "Courier", true, false))
