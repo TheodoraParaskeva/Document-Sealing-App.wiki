@@ -2,7 +2,7 @@ Welcome to the Document-Sealing-App wiki!
 
 📄 Document Sealing App Overview:
 
-The Document Sealing App streamlines and automates the process of submitting and managing document sealing requests. It is designed to improve operational efficiency and minimize the risk of human error.
+The Document Sealing App streamlines and automates the process of submitting and managing document sealing requests. It is designed to improve operational efficiency and minimise the risk of human error.
 The solution consists of the following components:
 
 Canvas App: Provides a user-friendly interface for submitting sealing requests and viewing related data.
