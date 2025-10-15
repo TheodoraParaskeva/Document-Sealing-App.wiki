@@ -1,6 +1,6 @@
-## Welcome to the Document-Sealing-App wiki!
+# Welcome to the Document-Sealing-App wiki!
 
-### 📄 Document Sealing App Overview:
+# 📄 Document Sealing App Overview:
 
 The Document Sealing App is designed to streamline the submission, approval, and tracking of document sealing requests. It integrates several Microsoft 365 components to deliver a seamless and efficient user experience:
 
@@ -85,7 +85,7 @@ Provides dynamic search functionality with four key components:
 
 <img width="736" height="775" alt="image" src="https://github.com/user-attachments/assets/0da8b9dc-1438-4c45-bdd7-b849e6eeed67" />
 
-### ⚙️ Cloud Flow Actions
+⚙️ Cloud Flow Actions
 The Cloud Flow includes several automated steps to:
 
 * Update the SharePoint list item
