@@ -16,13 +16,13 @@ _This solution enhances operational efficiency, improves data integrity, and ens
 
 <img width="757" height="316" alt="image" src="https://github.com/user-attachments/assets/a8ac31ef-cbea-4477-abbb-a3b626a5ca52" />
 
-### 📱 Document Sealing App – User Screens
+### 📱 Screen Navigation
 
 The app includes several screens designed to guide users through the sealing request process:
 
 * Home – Main navigation screen.
 * AddRecordsScreen – Submit new requests with field validation.
-* DetailScreen1 – View full request details.
+* DetailScreen – View full request details.
 * SuccessScreen – Confirmation of successful submission.
 * Search – Find existing requests by ID, Name, or Address.
 
