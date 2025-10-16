@@ -1,6 +1,7 @@
 # Welcome to the Document-Sealing-App wiki!
 
 **_Important Note_**
+
 **_This example is provided for informational and inspirational purposes only. It demonstrates one possible approach for integrating a Canvas App with a SharePoint List, including generating a unique reference and mapping data back to SharePoint._**
 
 **_No Warranty or Support_**
