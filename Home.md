@@ -127,3 +127,5 @@ If documents are to be couriered or posted:
 <img width="525" height="594" alt="image" src="https://github.com/user-attachments/assets/bc89b988-4a68-4283-b55a-950a841d7c9d" />
 
 This marks the end of the Cloud Flow process.
+
+## SharePoint Integration:
