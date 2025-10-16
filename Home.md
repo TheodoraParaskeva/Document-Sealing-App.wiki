@@ -1,5 +1,15 @@
 # Welcome to the Document-Sealing-App wiki!
 
+**_Important Note_**
+**_This example is provided for informational and inspirational purposes only. It demonstrates one possible approach for integrating a Canvas App with a SharePoint List, including generating a unique reference and mapping data back to SharePoint._**
+
+**_No Warranty or Support_**
+**_This solution is offered as-is, without any guarantee of functionality, reliability, or ongoing support._**
+
+**_Intended Use_**
+**_The goal is to give users ideas and guidance so they can create their own versions tailored to their specific requirements and organizational standards._**
+
+
 # 📄 Document Sealing App Overview:
 
 The Document Sealing App is designed to streamline the submission, approval, and tracking of document sealing requests. It integrates several Microsoft 365 components to deliver a seamless and efficient user experience:
