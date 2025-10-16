@@ -86,7 +86,7 @@ Provides dynamic search functionality with four key components:
 
 <img width="736" height="775" alt="image" src="https://github.com/user-attachments/assets/0da8b9dc-1438-4c45-bdd7-b849e6eeed67" />
 
-**⚙️ Cloud Flow Actions**
+### ⚙️ Cloud Flow Actions
 The Cloud Flow includes several automated steps to:
 
 * Update the SharePoint list item
@@ -97,7 +97,7 @@ The Cloud Flow includes several automated steps to:
 
 <img width="510" height="634" alt="image" src="https://github.com/user-attachments/assets/c97653ab-d4ae-4ce2-90ed-d3efdeb0f323" />
 
-**🔄 Conditional Logic in Cloud Flow**
+### 🔄 Conditional Logic in Cloud Flow
 The Cloud Flow includes conditional controls that guide the process based on the outcome of the approval:
 
 **✅ If Approved:**
