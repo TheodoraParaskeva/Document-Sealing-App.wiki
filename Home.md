@@ -17,8 +17,9 @@ _This solution enhances operational efficiency, improves data integrity, and ens
 
 <img width="757" height="316" alt="image" src="https://github.com/user-attachments/assets/a8ac31ef-cbea-4477-abbb-a3b626a5ca52" />
 
+## Canvas App:
 
-## 📱 Screen Navigation
+### 📱 Screen Navigation
 
 The app includes several screens designed to guide users through the sealing request process:
 
@@ -79,7 +80,7 @@ Provides dynamic search functionality with four key components:
 
 <img width="512" height="70" alt="image" src="https://github.com/user-attachments/assets/5523636a-d741-44fc-9d40-487b77af3ce2" />
 
-### ☁️ Cloud Flow Automation
+### ☁️ Cloud Flow Automation:
 
 * A cloud flow automatically triggers processes such as updating the SharePoint List and initiating approvals. The flow is activated when a new entry is added to the SharePoint List.
 
