@@ -140,3 +140,18 @@ If documents are to be couriered or posted:
 This marks the end of the Cloud Flow process.
 
 ## SharePoint Integration:
+
+### 📂 Data Storage and Integration:
+The application leverages a SharePoint List as its primary data repository. This list acts as a structured database where all records related to the document sealing process are stored. When a user interacts with the Canvas App and submits the required information:
+
+### 📝 Data Capture:
+The application collects all input fields and validates them within the Canvas interface.
+
+### 🔑 Unique Reference Generation:
+Upon successful submission, the system automatically generates a unique reference ID. This ID serves as the key identifier for the record, ensuring traceability and simplifying future lookups.
+
+### 🔗 Data Mapping to SharePoint
+All captured data, along with the generated reference, is then written back to the designated SharePoint List. This ensures:
+
+### ✅ Centralised storage for easy access and reporting:
+Integration with other Microsoft 365 services for workflows, automation, and auditing.
