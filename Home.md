@@ -155,3 +155,25 @@ All captured data, along with the generated reference, is then written back to t
 
 ### ✅ Centralised storage for easy access and reporting:
 Integration with other Microsoft 365 services for workflows, automation, and auditing.
+
+<img width="1695" height="700" alt="image" src="https://github.com/user-attachments/assets/e984fc64-9615-44db-9ad2-b3f0b7159093" />
+
+### SharePoint Integration logic within the Canvas App - placed in the search function:
+
+This logic first sorts the SharePoint list by the Date column in descending order so the most recent entries appear first. It then filters the sorted data to include only records from the current year (where the Date is greater than or equal to January 1 of the current year). Additionally, it applies a search condition: if the search box is empty, all current-year records are shown; otherwise, it returns only those records where the entered text matches any of the following fields—Full Name, Ref No 3, or Address. This ensures users see the latest, relevant records while supporting flexible keyword-based searching across multiple fields.
+
+### Power Fx Logic:
+
+Filter(
+    Sort(
+        'Enter SharePoint List',
+        Date,
+        SortOrder.Descending
+    ),
+    Date >= Date(
+        Year(Today()),
+        1,
+        1
+    ) && (IsBlank(textInputSearch_7.Text) || textInputSearch_7.Text in 'Full Name' || textInputSearch_7.Text in 'Ref No 3' || textInputSearch_7.Text in Address)
+)
+
