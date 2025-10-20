@@ -177,3 +177,4 @@ Filter(
     ) && (IsBlank(textInputSearch_7.Text) || textInputSearch_7.Text in 'Full Name' || textInputSearch_7.Text in 'Ref No 3' || textInputSearch_7.Text in Address)
 )
 
+_**All references related to Notting Hill Genesis have been removed from the solution file code contained in the repository.**_
