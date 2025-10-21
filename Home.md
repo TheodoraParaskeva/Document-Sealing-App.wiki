@@ -36,7 +36,7 @@ The app includes several screens designed to guide users through the sealing req
 
 1. Home – Main navigation screen:
 
-<img width="878" height="503" alt="image" src="https://github.com/user-attachments/assets/d2e74ea3-cdf7-4179-b8f9-2392918b8777" />
+<img width="1427" height="422" alt="image" src="https://github.com/user-attachments/assets/d3aaf293-f052-472d-b771-4c8e5ba21cfc" />
 
 2. 📝 AddRecordsScreen – Submit new requests with field validation.
 
